@@ -1,0 +1,29 @@
+{
+  "name": "apex-leadership-group---elevate-your-executive-potential",
+  "version": "1.0.0",
+  "description": "Apex Leadership Group empowers Fortune 500 executives to achieve peak performance through personalized coaching, strategic guidance, and transformative leadership development.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server"
+  },
+  "keywords": [
+    "static-site",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "ai-generated"
+  ],
+  "author": "AI Site Generator",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/repo.git"
+  },
+  "homepage": "https://username.github.io/repo/",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

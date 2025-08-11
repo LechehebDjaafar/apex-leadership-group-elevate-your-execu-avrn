@@ -1,0 +1,17 @@
+/* style.css */
+:root {
+    --primary-color: #002D62; /* Navy */
+    --secondary-color: #FFD700; /* Gold */
+    --text-color: #fff;
+    --background-color: #f8f8f8;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* ... rest of the CSS (responsive design, animations, etc.) */
